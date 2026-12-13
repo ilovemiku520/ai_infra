@@ -1,0 +1,16 @@
+{"op":"start","id":"direct","tokens":2056}
+{"op":"fork","id":"induction","parent":"direct"}
+{"op":"fork","id":"contradiction","parent":"direct"}
+{"op":"fork","id":"construction","parent":"direct"}
+{"op":"append","id":"direct","tokens":80}
+{"op":"append","id":"induction","tokens":121}
+{"op":"append","id":"contradiction","tokens":96}
+{"op":"append","id":"construction","tokens":127}
+{"op":"finish","id":"direct"}
+{"op":"finish","id":"contradiction"}
+{"op":"fork","id":"strong_induction","parent":"induction"}
+{"op":"append","id":"strong_induction","tokens":224}
+{"op":"append","id":"induction","tokens":128}
+{"op":"finish","id":"construction"}
+{"op":"finish","id":"induction"}
+{"op":"finish","id":"strong_induction"}
